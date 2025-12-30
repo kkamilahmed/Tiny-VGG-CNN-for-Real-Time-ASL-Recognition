@@ -1,3 +1,0 @@
-C:/Users/ayaan/Desktop/Translator/build/CMakeFiles/opencv_test.dir
-C:/Users/ayaan/Desktop/Translator/build/CMakeFiles/ALL_BUILD.dir
-C:/Users/ayaan/Desktop/Translator/build/CMakeFiles/ZERO_CHECK.dir
